@@ -1,4 +1,6 @@
-﻿Console.WriteLine("=========================================");
+﻿using CommerceFlow.ConsoleUI.Entities;
+
+Console.WriteLine("=========================================");
 Console.WriteLine("         COMMERCEFLOW E-COMMERCE         ");
 Console.WriteLine("=========================================");
 Console.WriteLine();
@@ -24,3 +26,21 @@ Console.WriteLine("----------------------------------------");
 Console.Write("Lutfen yapmak istediginiz islemi seciniz: ");
 
 string? secim = Console.ReadLine();
+
+if (secim == "1")
+{
+    Product p = new Product();
+    p.CategoryId = 1;
+    p.ProductId = 1204;
+    p.ProductName = "Bilgisayar";
+    p.StockQuantity = 100;
+    p.Price = 45000;
+    p.Description = "Yeni nesil guclu islemci";
+    p.IsActive = true;
+    p.ProductCode = "BLG001";
+
+    Console.WriteLine("Urun Adi: " + p.ProductName);
+    Console.WriteLine("Fiyati: " + p.Price);
+    Console.WriteLine("Stok: " + p.StockQuantity + " - " + "Urun Kodu: " + p.ProductCode);
+}
+
