@@ -45,9 +45,16 @@
 //}
 
 using CommerceFlow.ConsoleUI.Data;
+using CommerceFlow.ConsoleUI.Helpers;
 
 
 CustomerData customerData = new CustomerData();
+ConsoleDesign consoleDesign = new ConsoleDesign();
+
+consoleDesign.ShowBanner();
 customerData.GetExampleCustomers();
+consoleDesign.ShowBanner();
+customerData.GetExampleCategories();
+consoleDesign.ShowBanner();
 Console.ReadLine();
  

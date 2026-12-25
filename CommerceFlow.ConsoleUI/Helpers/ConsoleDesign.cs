@@ -15,6 +15,7 @@ namespace CommerceFlow.ConsoleUI.Helpers
             Console.ResetColor();
             Console.WriteLine("      E-Ticaret Yonetim Similasyonu         ");
             Console.WriteLine();
+            
         }
     }
 }
