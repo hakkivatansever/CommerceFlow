@@ -56,5 +56,10 @@ customerData.GetExampleCustomers();
 consoleDesign.ShowBanner();
 customerData.GetExampleCategories();
 consoleDesign.ShowBanner();
+Console.WriteLine();
+
+consoleDesign.ShowSectionHeader("Meyve Listesi ");
+customerData.GetExampleProducts();
+
 Console.ReadLine();
  

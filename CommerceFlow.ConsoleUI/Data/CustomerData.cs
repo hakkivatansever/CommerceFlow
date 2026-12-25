@@ -22,5 +22,16 @@ namespace CommerceFlow.ConsoleUI.Data
             Console.WriteLine("5-Hobi");
             Console.WriteLine("6-Gida");
         }
+
+        public void GetExampleProducts()
+        {
+            Console.WriteLine("Urun1: Elma");
+            Console.WriteLine("Urun2: Portakal");
+            Console.WriteLine("Urun3: Kiraz");
+            Console.WriteLine("Urun4: Karpuz");
+            Console.WriteLine("Urun5: Mango");
+            Console.WriteLine("Urun6: Havuc");
+            
+        }
     }
 }

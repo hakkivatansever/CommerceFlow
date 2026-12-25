@@ -17,5 +17,18 @@ namespace CommerceFlow.ConsoleUI.Helpers
             Console.WriteLine();
             
         }
+
+        public void ShowSectionHeader(string title)
+        {
+            Console.ForegroundColor = ConsoleColor.Yellow;
+
+            Console.WriteLine();
+            Console.WriteLine("==============================");
+            Console.WriteLine($"            {title}          ");
+            Console.WriteLine("==============================");
+
+            Console.ResetColor();
+            Console.WriteLine();
+        }
     }
 }
