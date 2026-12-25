@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace CommerceFlow.ConsoleUI.Helpers
+{
+    public class ConsoleDesign
+    {
+        public void ShowBanner()
+        {
+            Console.ForegroundColor = ConsoleColor.Cyan;
+            Console.WriteLine("======================================");
+            Console.WriteLine("      COMMERCEFLOW E-COMMERCE         ");
+            Console.WriteLine("======================================");
+            Console.ResetColor();
+            Console.WriteLine("      E-Ticaret Yonetim Similasyonu         ");
+            Console.WriteLine();
+        }
+    }
+}

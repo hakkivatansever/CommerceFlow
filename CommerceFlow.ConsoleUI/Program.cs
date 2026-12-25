@@ -50,3 +50,4 @@ using CommerceFlow.ConsoleUI.Data;
 CustomerData customerData = new CustomerData();
 customerData.GetExampleCustomers();
 Console.ReadLine();
+ 
