@@ -65,8 +65,20 @@
 
 //----------------------------------------------------------------------------------------------------------------------------------
 
-using CommerceFlow.ConsoleUI.Helpers;
+//using CommerceFlow.ConsoleUI.Helpers;
 
-ArithmeticOperations arithmeticOperations = new ArithmeticOperations();
-arithmeticOperations.AddNumbers(5,8);
-Console.ReadKey();
+//ArithmeticOperations arithmeticOperations = new ArithmeticOperations();
+//arithmeticOperations.AddNumbers(5,8);
+//Console.ReadKey();
+
+//----------------------------------------------------------------------------------------------------------------------------------
+
+using CommerceFlow.ConsoleUI.HotelExample;
+
+Receptionist receptionist = new Receptionist();
+receptionist.FullName = "Ayse Demir";
+
+receptionist.ShowRoom();
+receptionist.ShowSalary();
+
+Console.ReadLine();
