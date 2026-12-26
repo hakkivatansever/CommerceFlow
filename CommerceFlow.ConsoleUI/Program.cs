@@ -43,23 +43,30 @@
 //    Console.WriteLine("Fiyati: " + p.Price);
 //    Console.WriteLine("Stok: " + p.StockQuantity + " - " + "Urun Kodu: " + p.ProductCode);
 //}
+//----------------------------------------------------------------------------------------------------------------------------
+//using CommerceFlow.ConsoleUI.Data;
+//using CommerceFlow.ConsoleUI.Helpers;
 
-using CommerceFlow.ConsoleUI.Data;
+
+//CustomerData customerData = new CustomerData();
+//ConsoleDesign consoleDesign = new ConsoleDesign();
+
+//consoleDesign.ShowBanner();
+//customerData.GetExampleCustomers();
+//consoleDesign.ShowBanner();
+//customerData.GetExampleCategories();
+//consoleDesign.ShowBanner();
+//Console.WriteLine();
+
+//consoleDesign.ShowSectionHeader("Meyve Listesi ");
+//customerData.GetExampleProducts();
+
+//Console.ReadLine();
+
+//----------------------------------------------------------------------------------------------------------------------------------
+
 using CommerceFlow.ConsoleUI.Helpers;
 
-
-CustomerData customerData = new CustomerData();
-ConsoleDesign consoleDesign = new ConsoleDesign();
-
-consoleDesign.ShowBanner();
-customerData.GetExampleCustomers();
-consoleDesign.ShowBanner();
-customerData.GetExampleCategories();
-consoleDesign.ShowBanner();
-Console.WriteLine();
-
-consoleDesign.ShowSectionHeader("Meyve Listesi ");
-customerData.GetExampleProducts();
-
-Console.ReadLine();
- 
+ArithmeticOperations arithmeticOperations = new ArithmeticOperations();
+arithmeticOperations.AddNumbers(5,8);
+Console.ReadKey();
